@@ -21,9 +21,9 @@
 
 ## วิดีโอสาธิต
 
-<a href="media/jormae-demo.mp4"><img src="media/jormae-demo-poster.jpg" width="270" alt="วิดีโอสาธิตจอแม่ (แตะเพื่อเล่น)"></a>
+<a href="https://wachirakorn.github.io/jormae-releases/"><img src="media/jormae-demo-poster.jpg" width="270" alt="วิดีโอสาธิตจอแม่ (แตะเพื่อเล่น)"></a>
 
-**[▶️ ดูวิดีโอสาธิต (1:54)](media/jormae-demo.mp4)** · ติดตั้งจาก GitHub → ใช้หน้าหลัก → ตั้งค่า Telegram และลูกหลานสั่งงาน · ภาพจำลองทั้งหมด ไม่ใช่ข้อมูลจริง
+**[▶️ ดูวิดีโอสาธิต (1:54)](https://wachirakorn.github.io/jormae-releases/)** · ติดตั้งจาก GitHub → ใช้หน้าหลัก → ตั้งค่า Telegram และลูกหลานสั่งงาน · แตะแล้วเปิดหน้าเว็บที่เล่นวิดีโอ · ภาพจำลองทั้งหมด ไม่ใช่ข้อมูลจริง
 
 ## ดาวน์โหลด
 

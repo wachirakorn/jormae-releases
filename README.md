@@ -5,6 +5,12 @@
 
 ใช้งานได้ฟรีทุกฟีเจอร์ · repo นี้มีไว้แจกไฟล์ติดตั้ง (APK) เท่านั้น
 
+## วิดีโอสาธิต
+
+<a href="media/jormae-demo.mp4"><img src="media/jormae-demo-poster.jpg" width="270" alt="วิดีโอสาธิตจอแม่ (แตะเพื่อเล่น)"></a>
+
+**[▶️ ดูวิดีโอสาธิต (1:54)](media/jormae-demo.mp4)** · ติดตั้งจาก GitHub → ใช้หน้าหลัก → ตั้งค่า Telegram และลูกหลานสั่งงาน · ภาพจำลองทั้งหมด ไม่ใช่ข้อมูลจริง
+
 ## ดาวน์โหลด
 
 **[⬇️ ดาวน์โหลดเวอร์ชันล่าสุด](https://github.com/wachirakorn/jormae-releases/releases/latest)** → เลื่อนลงไปที่ Assets → แตะไฟล์ `jormae-X.Y.Z.apk`
